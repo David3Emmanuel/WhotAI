@@ -2,15 +2,20 @@ import random
 from game import WhotGame
 from rules import WhotRule
 from players import RandomWhotPlayer, GreedyWhotPlayer, WickedWhotPlayer, HumanWhotPlayer
+from ai import StatelessAIWhotPlayer
 
 players = [
-    RandomWhotPlayer(),
-    RandomWhotPlayer(),
-    GreedyWhotPlayer(),
-    GreedyWhotPlayer(),
-    WickedWhotPlayer(),
-    WickedWhotPlayer(),
-    HumanWhotPlayer()
+    # RandomWhotPlayer(),
+    # RandomWhotPlayer(),
+    # GreedyWhotPlayer(),
+    # GreedyWhotPlayer(),
+    # WickedWhotPlayer(),
+    # WickedWhotPlayer(),
+    # HumanWhotPlayer(),
+    StatelessAIWhotPlayer(),
+    StatelessAIWhotPlayer(),
+    StatelessAIWhotPlayer(),
+    StatelessAIWhotPlayer(),
 ]
 random.shuffle(players)
 

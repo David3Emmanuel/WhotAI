@@ -1,0 +1,849 @@
+Top card: SQUARE(13)
+Market size: 33
+
+StatelessAI#2: 5 cards
+StatelessAI#1: 5 cards
+StatelessAI#4: 5 cards
+StatelessAI#3: 5 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#2 passes
+--------------------
+Top card: SQUARE(13)
+Market size: 32
+
+StatelessAI#2: 6 cards
+StatelessAI#1: 5 cards
+StatelessAI#4: 5 cards
+StatelessAI#3: 5 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#1 plays SQUARE(2)
+--------------------
+Top card: SQUARE(2)
+Market size: 32
+
+StatelessAI#2: 6 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 5 cards
+StatelessAI#3: 5 cards
+
+Required shape: None
+Required defense: True
+Defense penalty: 2
+--------------------
+StatelessAI#4 failed to defend against SQUARE(2)
+StatelessAI#4 passes
+--------------------
+Top card: SQUARE(2)
+Market size: 30
+
+StatelessAI#2: 6 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 7 cards
+StatelessAI#3: 5 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#3 plays SQUARE(14)
+--------------------
+Top card: SQUARE(14)
+Market size: 27
+
+StatelessAI#2: 7 cards
+StatelessAI#1: 5 cards
+StatelessAI#4: 8 cards
+StatelessAI#3: 4 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#3 plays WHOT(20) and requests CardShape.CIRCLE
+--------------------
+Top card: WHOT(20)
+Market size: 27
+
+StatelessAI#2: 7 cards
+StatelessAI#1: 5 cards
+StatelessAI#4: 8 cards
+StatelessAI#3: 3 cards
+
+Required shape: CardShape.CIRCLE
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#2 plays CIRCLE(7)
+--------------------
+Top card: CIRCLE(7)
+Market size: 27
+
+StatelessAI#2: 6 cards
+StatelessAI#1: 5 cards
+StatelessAI#4: 8 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#1 plays CIRCLE(14)
+--------------------
+Top card: CIRCLE(14)
+Market size: 24
+
+StatelessAI#2: 7 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 9 cards
+StatelessAI#3: 4 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#1 plays CIRCLE(4)
+--------------------
+Top card: CIRCLE(4)
+Market size: 24
+
+StatelessAI#2: 7 cards
+StatelessAI#1: 3 cards
+StatelessAI#4: 9 cards
+StatelessAI#3: 4 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#4 plays WHOT(20) and requests CardShape.CIRCLE
+--------------------
+Top card: WHOT(20)
+Market size: 24
+
+StatelessAI#2: 7 cards
+StatelessAI#1: 3 cards
+StatelessAI#4: 8 cards
+StatelessAI#3: 4 cards
+
+Required shape: CardShape.CIRCLE
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#3 plays CIRCLE(8)
+--------------------
+Top card: CIRCLE(8)
+Market size: 24
+
+StatelessAI#2: 7 cards
+StatelessAI#1: 3 cards
+StatelessAI#4: 8 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#1 plays CIRCLE(10)
+--------------------
+Top card: CIRCLE(10)
+Market size: 24
+
+StatelessAI#2: 7 cards
+StatelessAI#1: 2 cards
+StatelessAI#4: 8 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#4 passes
+--------------------
+Top card: CIRCLE(10)
+Market size: 23
+
+StatelessAI#2: 7 cards
+StatelessAI#1: 2 cards
+StatelessAI#4: 9 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#3 plays TRIANGLE(10)
+--------------------
+Top card: TRIANGLE(10)
+Market size: 23
+
+StatelessAI#2: 7 cards
+StatelessAI#1: 2 cards
+StatelessAI#4: 9 cards
+StatelessAI#3: 2 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#2 plays TRIANGLE(7)
+--------------------
+Top card: TRIANGLE(7)
+Market size: 23
+
+StatelessAI#2: 6 cards
+StatelessAI#1: 2 cards
+StatelessAI#4: 9 cards
+StatelessAI#3: 2 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+>>> StatelessAI#1 has one card left!
+StatelessAI#1 plays TRIANGLE(12)
+--------------------
+Top card: TRIANGLE(12)
+Market size: 23
+
+StatelessAI#2: 6 cards
+StatelessAI#1: 1 cards
+StatelessAI#4: 9 cards
+StatelessAI#3: 2 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#4 plays TRIANGLE(13), CROSS(13)
+--------------------
+Top card: CROSS(13)
+Market size: 23
+
+StatelessAI#2: 6 cards
+StatelessAI#1: 1 cards
+StatelessAI#4: 7 cards
+StatelessAI#3: 2 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+>>> StatelessAI#3 has one card left!
+StatelessAI#3 plays CROSS(1)
+--------------------
+Top card: CROSS(1)
+Market size: 23
+
+StatelessAI#2: 6 cards
+StatelessAI#1: 1 cards
+StatelessAI#4: 7 cards
+StatelessAI#3: 1 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#3 passes
+--------------------
+Top card: CROSS(1)
+Market size: 22
+
+StatelessAI#2: 6 cards
+StatelessAI#1: 1 cards
+StatelessAI#4: 7 cards
+StatelessAI#3: 2 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#2 plays CROSS(3)
+--------------------
+Top card: CROSS(3)
+Market size: 22
+
+StatelessAI#2: 5 cards
+StatelessAI#1: 1 cards
+StatelessAI#4: 7 cards
+StatelessAI#3: 2 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#1 passes
+--------------------
+Top card: CROSS(3)
+Market size: 21
+
+StatelessAI#2: 5 cards
+StatelessAI#1: 2 cards
+StatelessAI#4: 7 cards
+StatelessAI#3: 2 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#4 passes
+--------------------
+Top card: CROSS(3)
+Market size: 20
+
+StatelessAI#2: 5 cards
+StatelessAI#1: 2 cards
+StatelessAI#4: 8 cards
+StatelessAI#3: 2 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+>>> StatelessAI#3 has one card left!
+StatelessAI#3 plays CROSS(11)
+--------------------
+Top card: CROSS(11)
+Market size: 20
+
+StatelessAI#2: 5 cards
+StatelessAI#1: 2 cards
+StatelessAI#4: 8 cards
+StatelessAI#3: 1 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#2 plays WHOT(20) and requests CardShape.CIRCLE
+--------------------
+Top card: WHOT(20)
+Market size: 20
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 2 cards
+StatelessAI#4: 8 cards
+StatelessAI#3: 1 cards
+
+Required shape: CardShape.CIRCLE
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#1 passes
+--------------------
+Top card: WHOT(20)
+Market size: 19
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 3 cards
+StatelessAI#4: 8 cards
+StatelessAI#3: 1 cards
+
+Required shape: CardShape.CIRCLE
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#4 plays CIRCLE(11)
+--------------------
+Top card: CIRCLE(11)
+Market size: 19
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 3 cards
+StatelessAI#4: 7 cards
+StatelessAI#3: 1 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#3 passes
+--------------------
+Top card: CIRCLE(11)
+Market size: 18
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 3 cards
+StatelessAI#4: 7 cards
+StatelessAI#3: 2 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#2 plays CIRCLE(12)
+--------------------
+Top card: CIRCLE(12)
+Market size: 18
+
+StatelessAI#2: 3 cards
+StatelessAI#1: 3 cards
+StatelessAI#4: 7 cards
+StatelessAI#3: 2 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#1 passes
+--------------------
+Top card: CIRCLE(12)
+Market size: 17
+
+StatelessAI#2: 3 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 7 cards
+StatelessAI#3: 2 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#4 passes
+--------------------
+Top card: CIRCLE(12)
+Market size: 16
+
+StatelessAI#2: 3 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 8 cards
+StatelessAI#3: 2 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#3 passes
+--------------------
+Top card: CIRCLE(12)
+Market size: 15
+
+StatelessAI#2: 3 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 8 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#2 passes
+--------------------
+Top card: CIRCLE(12)
+Market size: 14
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 8 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#1 passes
+--------------------
+Top card: CIRCLE(12)
+Market size: 13
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 5 cards
+StatelessAI#4: 8 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#4 plays WHOT(20) and requests CardShape.CIRCLE
+--------------------
+Top card: WHOT(20)
+Market size: 13
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 5 cards
+StatelessAI#4: 7 cards
+StatelessAI#3: 3 cards
+
+Required shape: CardShape.CIRCLE
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#3 passes
+--------------------
+Top card: WHOT(20)
+Market size: 12
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 5 cards
+StatelessAI#4: 7 cards
+StatelessAI#3: 4 cards
+
+Required shape: CardShape.CIRCLE
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#2 plays CIRCLE(1)
+--------------------
+Top card: CIRCLE(1)
+Market size: 12
+
+StatelessAI#2: 3 cards
+StatelessAI#1: 5 cards
+StatelessAI#4: 7 cards
+StatelessAI#3: 4 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#2 passes
+--------------------
+Top card: CIRCLE(1)
+Market size: 11
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 5 cards
+StatelessAI#4: 7 cards
+StatelessAI#3: 4 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#1 plays STAR(1)
+--------------------
+Top card: STAR(1)
+Market size: 11
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 7 cards
+StatelessAI#3: 4 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#1 plays STAR(3)
+--------------------
+Top card: STAR(3)
+Market size: 11
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 3 cards
+StatelessAI#4: 7 cards
+StatelessAI#3: 4 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#4 plays STAR(2)
+--------------------
+Top card: STAR(2)
+Market size: 11
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 3 cards
+StatelessAI#4: 6 cards
+StatelessAI#3: 4 cards
+
+Required shape: None
+Required defense: True
+Defense penalty: 2
+--------------------
+StatelessAI#3 plays TRIANGLE(2)
+--------------------
+Top card: TRIANGLE(2)
+Market size: 11
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 3 cards
+StatelessAI#4: 6 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: True
+Defense penalty: 4
+--------------------
+StatelessAI#2 failed to defend against TRIANGLE(2)
+StatelessAI#2 passes
+--------------------
+Top card: TRIANGLE(2)
+Market size: 7
+
+StatelessAI#2: 8 cards
+StatelessAI#1: 3 cards
+StatelessAI#4: 6 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#1 passes
+--------------------
+Top card: TRIANGLE(2)
+Market size: 6
+
+StatelessAI#2: 8 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 6 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#4 plays TRIANGLE(8)
+--------------------
+Top card: TRIANGLE(8)
+Market size: 6
+
+StatelessAI#2: 8 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 5 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#2 plays TRIANGLE(11)
+--------------------
+Top card: TRIANGLE(11)
+Market size: 6
+
+StatelessAI#2: 7 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 5 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#1 passes
+--------------------
+Top card: TRIANGLE(11)
+Market size: 5
+
+StatelessAI#2: 7 cards
+StatelessAI#1: 5 cards
+StatelessAI#4: 5 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#4 plays SQUARE(11)
+--------------------
+Top card: SQUARE(11)
+Market size: 5
+
+StatelessAI#2: 7 cards
+StatelessAI#1: 5 cards
+StatelessAI#4: 4 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#3 plays SQUARE(7)
+--------------------
+Top card: SQUARE(7)
+Market size: 5
+
+StatelessAI#2: 7 cards
+StatelessAI#1: 5 cards
+StatelessAI#4: 4 cards
+StatelessAI#3: 2 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#2 plays SQUARE(10)
+--------------------
+Top card: SQUARE(10)
+Market size: 5
+
+StatelessAI#2: 6 cards
+StatelessAI#1: 5 cards
+StatelessAI#4: 4 cards
+StatelessAI#3: 2 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#1 plays CROSS(10)
+--------------------
+Top card: CROSS(10)
+Market size: 5
+
+StatelessAI#2: 6 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 4 cards
+StatelessAI#3: 2 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#4 passes
+--------------------
+Top card: CROSS(10)
+Market size: 4
+
+StatelessAI#2: 6 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 5 cards
+StatelessAI#3: 2 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#3 passes
+--------------------
+Top card: CROSS(10)
+Market size: 3
+
+StatelessAI#2: 6 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 5 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#2 plays WHOT(20) and requests CardShape.CIRCLE
+--------------------
+Top card: WHOT(20)
+Market size: 3
+
+StatelessAI#2: 5 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 5 cards
+StatelessAI#3: 3 cards
+
+Required shape: CardShape.CIRCLE
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#1 plays CIRCLE(13)
+--------------------
+Top card: CIRCLE(13)
+Market size: 3
+
+StatelessAI#2: 5 cards
+StatelessAI#1: 3 cards
+StatelessAI#4: 5 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#4 passes
+--------------------
+Top card: CIRCLE(13)
+Market size: 2
+
+StatelessAI#2: 5 cards
+StatelessAI#1: 3 cards
+StatelessAI#4: 6 cards
+StatelessAI#3: 3 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+>>> StatelessAI#3 has one card left!
+StatelessAI#3 plays CIRCLE(3), SQUARE(3)
+--------------------
+Top card: SQUARE(3)
+Market size: 2
+
+StatelessAI#2: 5 cards
+StatelessAI#1: 3 cards
+StatelessAI#4: 6 cards
+StatelessAI#3: 1 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#2 plays TRIANGLE(3)
+--------------------
+Top card: TRIANGLE(3)
+Market size: 2
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 3 cards
+StatelessAI#4: 6 cards
+StatelessAI#3: 1 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#1 passes
+--------------------
+Top card: TRIANGLE(3)
+Market size: 1
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 6 cards
+StatelessAI#3: 1 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#4 plays TRIANGLE(4)
+--------------------
+Top card: TRIANGLE(4)
+Market size: 1
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 5 cards
+StatelessAI#3: 1 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+StatelessAI#3 plays TRIANGLE(1)
+--------------------
+Top card: TRIANGLE(1)
+Market size: 1
+
+StatelessAI#2: 4 cards
+StatelessAI#1: 4 cards
+StatelessAI#4: 5 cards
+StatelessAI#3: 0 cards
+
+Required shape: None
+Required defense: False
+Defense penalty: 0
+--------------------
+Game over!
+1. StatelessAI#3 with 0 points
+2. StatelessAI#1 with 19 points
+3. StatelessAI#2 with 34 points
+4. StatelessAI#4 with 39 points
