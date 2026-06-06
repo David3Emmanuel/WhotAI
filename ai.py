@@ -138,27 +138,34 @@ class StatelessAIWhotPlayer(WhotPlayer):
         if not valid_moves:
             return None
         
-        base_input = torch.cat((
-            card_to_vector(top_card),
-            enum_to_vector(required_shape, CardShape),
-            torch.tensor([required_defense], dtype=torch.float32),
-            enum_list_to_vector(rules),
-            card_number_to_vector(double_deck_number)
-        ))
+        def build_input(options: Sequence[WhotCard]):
+            base_input = torch.cat((
+                card_to_vector(top_card),
+                enum_to_vector(required_shape, CardShape),
+                torch.tensor([required_defense], dtype=torch.float32),
+                enum_list_to_vector(rules),
+                card_number_to_vector(double_deck_number)
+            ))
+            
+            return torch.stack([
+                torch.cat((base_input, card_to_vector(card)))
+                for card in options
+            ])
+            
+        def select_best_move(valid_moves):
+            input = build_input(valid_moves)
+            values: torch.Tensor = self.model(input)
+            best_idx = torch.argmax(values).item()
+            best_move = valid_moves[int(best_idx)]
+            return best_move
         
-        input = torch.stack([
-            torch.cat((base_input, card_to_vector(card)))
-            for card in valid_moves
-        ])
-        
-        values: torch.Tensor = self.model(input)
-        best_idx = torch.argmax(values).item()
-        best_move = valid_moves[int(best_idx)]
+        best_move = select_best_move(valid_moves)
         
         # Check for 20
         if best_move.shape == CardShape.WHOT:
             assert best_move.number == 20
-            # TODO: consider requesting a shape based on hand composition
-            return best_move, CardShape.CIRCLE
+            options = [WhotCard(shape, 20) for shape in CardShape if shape != CardShape.WHOT]
+            best_option = select_best_move(options)
+            return best_move, best_option.shape
         
         return best_move
