@@ -9,7 +9,7 @@ from torch import nn
 
 class MLP(nn.Module):
     
-    layers: list[nn.Module]
+    layers: nn.ModuleList
     hidden_activation: Callable
     output_activation: Callable
     
@@ -23,7 +23,7 @@ class MLP(nn.Module):
         super().__init__()
         
         sizes = [input, *(hidden or []), output]
-        self.layers = [nn.Linear(i,j) for i,j in zip(sizes[:-1], sizes[1:])]
+        self.layers = nn.ModuleList([nn.Linear(i,j) for i,j in zip(sizes[:-1], sizes[1:])])
         self.hidden_activation = hidden_activation or nn.functional.leaky_relu
         self.output_activation = output_activation or (lambda x: x)
     
