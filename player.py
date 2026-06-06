@@ -1,6 +1,6 @@
 from typing import Sequence
 from cards import CardShape, WhotCard
-from rules import WhotRules
+from rules import WhotRule
 
 
 def is_valid_move(card: WhotCard, top_card: WhotCard, required_shape: CardShape | None, required_defense: bool) -> bool:
@@ -43,7 +43,14 @@ class WhotPlayer:
     def _valid_moves(self, top_card: WhotCard, required_shape: CardShape | None, required_defense: bool) -> list[WhotCard]:
         return [card for card in self._hand if is_valid_move(card, top_card, required_shape, required_defense)]
 
-    def think(self, top_card: WhotCard, required_shape: CardShape | None, required_defense: bool, rules: Sequence[WhotRules], double_deck_number: int | None = None) -> WhotCard | None | tuple[WhotCard, CardShape]:
+    def think(
+        self,
+        top_card: WhotCard,
+        required_shape: CardShape | None,
+        required_defense: bool,
+        rules: Sequence[WhotRule],
+        double_deck_number: int | None = None
+    ) -> WhotCard | None | tuple[WhotCard, CardShape]:
         raise NotImplementedError
 
     def release_card(self, card: WhotCard):

@@ -1,7 +1,7 @@
 from enum import Enum, auto
 
 
-class WhotRules(Enum):
+class WhotRule(Enum):
     PICK_THREE       = auto()
     SUSPENSION       = auto()
     DOUBLE_DECKING   = auto()

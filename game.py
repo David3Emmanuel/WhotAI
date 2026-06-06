@@ -1,7 +1,7 @@
 import random
 from typing import Sequence
 from cards import ALL_CARDS, CardShape, WhotCard
-from rules import WhotRules
+from rules import WhotRule
 from player import WhotPlayer
 
 
@@ -16,9 +16,9 @@ class WhotGame:
     required_shape: CardShape | None
     required_defense: bool
     defense_penalty: int
-    rules: Sequence[WhotRules]
+    rules: Sequence[WhotRule]
 
-    def __init__(self, players: Sequence[WhotPlayer], n_deals: int = 5, rules: Sequence[WhotRules] | None = None):
+    def __init__(self, players: Sequence[WhotPlayer], n_deals: int = 5, rules: Sequence[WhotRule] | None = None):
         assert len(players) >= 2, "At least 2 players are required"
         assert n_deals > 0, "At least 1 card must be dealt to each player"
 
@@ -120,17 +120,17 @@ class WhotGame:
         first_move = move
 
         double_decked: list[WhotCard] = []
-        if WhotRules.DOUBLE_DECKING in self.rules and move.shape != CardShape.WHOT:
+        if WhotRule.DOUBLE_DECKING in self.rules and move.shape != CardShape.WHOT:
             while any(c.number == move.number and c.shape != CardShape.WHOT for c in player._hand):
                 dd = player.think(self.top_card, self.required_shape, self.required_defense, self.rules, double_deck_number=move.number)
                 if not isinstance(dd, WhotCard) or dd.number != move.number or dd.shape == CardShape.WHOT:
                     break
                 self.record_move(dd)
                 double_decked.append(dd)
-                if WhotRules.COMPOUND_DEFENSE in self.rules:
+                if WhotRule.COMPOUND_DEFENSE in self.rules:
                     if move.number == 2:
                         self.defense_penalty += 2
-                    elif move.number == 5 and WhotRules.PICK_THREE in self.rules:
+                    elif move.number == 5 and WhotRule.PICK_THREE in self.rules:
                         self.defense_penalty += 3
                 move = dd
 
@@ -160,20 +160,20 @@ class WhotGame:
         elif move.number == 2:
             self._rotate_turn()
             self.required_defense = True
-            if WhotRules.COMPOUND_DEFENSE in self.rules:
+            if WhotRule.COMPOUND_DEFENSE in self.rules:
                 self.defense_penalty += 2
             else:
                 self.defense_penalty = 2
         elif move.number == 5:
             self._rotate_turn()
-            if WhotRules.PICK_THREE in self.rules:
+            if WhotRule.PICK_THREE in self.rules:
                 self.required_defense = True
-                if WhotRules.COMPOUND_DEFENSE in self.rules:
+                if WhotRule.COMPOUND_DEFENSE in self.rules:
                     self.defense_penalty += 3
                 else:
                     self.defense_penalty = 3
         elif move.number == 8:
-            self._rotate_turn(2 if WhotRules.SUSPENSION in self.rules else 1)
+            self._rotate_turn(2 if WhotRule.SUSPENSION in self.rules else 1)
         elif move.number == 14:
             for player in self.players:
                 if player is not self.current_player:

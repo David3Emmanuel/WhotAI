@@ -1,7 +1,7 @@
 import random
 from typing import Sequence
 from cards import CardShape, WhotCard
-from rules import WhotRules
+from rules import WhotRule
 from player import WhotPlayer, best_one_with_followup
 
 
@@ -13,7 +13,7 @@ class RandomWhotPlayer(WhotPlayer):
         super().__init__(f"Random#{RandomWhotPlayer.count}")
         RandomWhotPlayer.count += 1
 
-    def think(self, top_card: WhotCard, required_shape: CardShape | None, required_defense: bool, rules: Sequence[WhotRules], double_deck_number: int | None = None) -> WhotCard | None | tuple[WhotCard, CardShape]:
+    def think(self, top_card: WhotCard, required_shape: CardShape | None, required_defense: bool, rules: Sequence[WhotRule], double_deck_number: int | None = None) -> WhotCard | None | tuple[WhotCard, CardShape]:
         if double_deck_number is not None:
             valid_moves = [c for c in self._hand if c.number == double_deck_number and c.shape != CardShape.WHOT]
         else:
@@ -35,7 +35,7 @@ class IdiotWhotPlayer(WhotPlayer):
         super().__init__(f"Idiot#{IdiotWhotPlayer.count}")
         IdiotWhotPlayer.count += 1
 
-    def think(self, top_card: WhotCard, required_shape: CardShape | None, required_defense: bool, rules: Sequence[WhotRules], double_deck_number: int | None = None) -> WhotCard | None | tuple[WhotCard, CardShape]:
+    def think(self, top_card: WhotCard, required_shape: CardShape | None, required_defense: bool, rules: Sequence[WhotRule], double_deck_number: int | None = None) -> WhotCard | None | tuple[WhotCard, CardShape]:
         return None
 
 
@@ -47,7 +47,7 @@ class GreedyWhotPlayer(WhotPlayer):
         super().__init__(f"Greedy#{GreedyWhotPlayer.count}")
         GreedyWhotPlayer.count += 1
 
-    def think(self, top_card: WhotCard, required_shape: CardShape | None, required_defense: bool, rules: Sequence[WhotRules], double_deck_number: int | None = None) -> WhotCard | None | tuple[WhotCard, CardShape]:
+    def think(self, top_card: WhotCard, required_shape: CardShape | None, required_defense: bool, rules: Sequence[WhotRule], double_deck_number: int | None = None) -> WhotCard | None | tuple[WhotCard, CardShape]:
         if double_deck_number is not None:
             same_number = [c for c in self._hand if c.number == double_deck_number and c.shape != CardShape.WHOT]
             return same_number[0] if same_number else None
@@ -79,18 +79,18 @@ class WickedWhotPlayer(WhotPlayer):
         super().__init__(f"Wicked#{WickedWhotPlayer.count}")
         WickedWhotPlayer.count += 1
 
-    def _evil_score(self, card: WhotCard, rules: Sequence[WhotRules]) -> int:
+    def _evil_score(self, card: WhotCard, rules: Sequence[WhotRule]) -> int:
         if card.number == 2:
             return 200
-        if card.number == 5 and WhotRules.PICK_THREE in rules:
+        if card.number == 5 and WhotRule.PICK_THREE in rules:
             return 190
-        if card.number == 8 and WhotRules.SUSPENSION in rules:
+        if card.number == 8 and WhotRule.SUSPENSION in rules:
             return 180
         if card.number == 14:
             return 150
         return card.number
 
-    def think(self, top_card: WhotCard, required_shape: CardShape | None, required_defense: bool, rules: Sequence[WhotRules], double_deck_number: int | None = None) -> WhotCard | None | tuple[WhotCard, CardShape]:
+    def think(self, top_card: WhotCard, required_shape: CardShape | None, required_defense: bool, rules: Sequence[WhotRule], double_deck_number: int | None = None) -> WhotCard | None | tuple[WhotCard, CardShape]:
         if double_deck_number is not None:
             same_number = [c for c in self._hand if c.number == double_deck_number and c.shape != CardShape.WHOT]
             return same_number[0] if same_number else None
@@ -119,7 +119,7 @@ class HumanWhotPlayer(WhotPlayer):
     def __init__(self, name: str = "Human"):
         super().__init__(name)
 
-    def think(self, top_card: WhotCard, required_shape: CardShape | None, required_defense: bool, _rules: Sequence[WhotRules], double_deck_number: int | None = None) -> WhotCard | None | tuple[WhotCard, CardShape]:
+    def think(self, top_card: WhotCard, required_shape: CardShape | None, required_defense: bool, rules: Sequence[WhotRule], double_deck_number: int | None = None) -> WhotCard | None | tuple[WhotCard, CardShape]:
         if double_deck_number is not None:
             options = [c for c in self._hand if c.number == double_deck_number and c.shape != CardShape.WHOT]
             if not options:

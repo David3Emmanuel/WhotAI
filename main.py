@@ -1,6 +1,6 @@
 import random
 from game import WhotGame
-from rules import WhotRules
+from rules import WhotRule
 from players import RandomWhotPlayer, GreedyWhotPlayer, WickedWhotPlayer, HumanWhotPlayer
 
 players = [
@@ -15,10 +15,10 @@ players = [
 random.shuffle(players)
 
 game = WhotGame(players, rules=[
-    WhotRules.PICK_THREE,
-    WhotRules.SUSPENSION,
-    WhotRules.DOUBLE_DECKING,
-    WhotRules.COMPOUND_DEFENSE
+    WhotRule.PICK_THREE,
+    WhotRule.SUSPENSION,
+    WhotRule.DOUBLE_DECKING,
+    WhotRule.COMPOUND_DEFENSE
 ])
 
 game.begin()
